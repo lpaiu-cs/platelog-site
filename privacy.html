@@ -2,7 +2,7 @@
 
 <span class="tape">platelog</span>
 <h1>개인정보 처리방침</h1>
-<p class="meta">시행일 2026년 10월 10일 · <a href="platelog.html">platelog</a> · <a href="support.html">지원</a></p>
+<p class="meta">시행일 2026년 12월 3일 · <a href="platelog.html">platelog</a> · <a href="support.html">지원</a></p>
 <p>platelog(이하 "앱")는 친구·연인·가족 2~6명의 작은 크루와 식사 사진을 나누는 앱입니다. 이 문서는 앱이 어떤 정보를 언제 왜 받는지, 누가 볼 수 있는지, 어떻게 지우는지를 적습니다.</p>
 <h2>1. 수집하는 정보</h2>
 <table><tr><th>정보</th><th>언제</th><th>왜</th></tr>
@@ -22,6 +22,7 @@
 <p>앱을 운영하려고 아래 회사에 처리를 맡깁니다. 정보는 앱을 쓸 때 인터넷으로 그때그때 넘어갑니다.</p>
 <ul>
 <li><strong>Supabase Pte. Ltd.</strong>(싱가포르 법인, 서버는 일본 도쿄 ap-northeast-1): 데이터베이스·파일 저장과 로그인. 1절의 정보 전부를 계정을 지울 때까지(5절) 보관합니다. 문의 <a href="mailto:privacy@supabase.com">privacy@supabase.com</a></li>
+<li><strong>Cloudflare, Inc.</strong>(미국 법인, 저장 위치는 아시아·태평양 지역으로 지정): 사진 파일 저장(Cloudflare R2). 앱에서 찍거나 올린 사진 파일을 사진이나 계정을 지울 때까지(5절) 보관합니다. 문의 <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a></li>
 <li><strong>Apple Inc.</strong>(미국): iPhone 알림 전달(APNs). 푸시 토큰, 알림 문구(크루원 닉네임, 쪽지·한마디 내용), 10분 동안만 열리는 사진 썸네일 주소를 전달에 필요한 동안 다룹니다(Apple 정책). <a href="https://www.apple.com/legal/privacy/contact/">개인정보 문의</a></li>
 <li><strong>Google LLC</strong>(미국): 안드로이드 알림 전달(FCM). 넘어가는 정보와 보관은 Apple과 같습니다(Google 정책). <a href="https://support.google.com/policies/contact/general_privacy_form">개인정보 문의</a></li>
 </ul>
@@ -31,7 +32,7 @@
 <li>데이터베이스의 모든 표에 행 단위 권한을 걸어, 사진·쪽지·반응은 서버가 같은 크루의 크루원에게만 내줍니다.</li>
 <li>서버 관리 키는 서버에만 두고 앱에는 넣지 않습니다.</li>
 <li>전송은 TLS로, 저장은 암호화됩니다. 사진은 짧게 만료되는 서명 URL로만 읽고, EXIF 메타데이터는 저장 전에 지웁니다.</li>
-<li>개인정보를 다루는 나라는 한국(운영자), 일본(서버), 싱가포르(Supabase), 미국(Apple·Google)입니다. 각 나라의 개인정보 보호 제도를 확인하고 위 조치를 합니다.</li>
+<li>개인정보를 다루는 나라는 한국(운영자), 일본(서버), 싱가포르(Supabase), 미국(Apple·Google·Cloudflare)입니다. Cloudflare에 맡긴 사진 파일의 저장 위치는 아시아·태평양 지역으로 지정하며, 실제 데이터센터는 Cloudflare가 정합니다. 각 나라의 개인정보 보호 제도를 확인하고 위 조치를 합니다.</li>
 </ul>
 <h2>5. 보관과 삭제</h2>
 <ul>
@@ -39,6 +40,7 @@
 <li>설정에서 사진 보존 기간(계속 · 30일 · 90일 · 1년)을 정하면 지난 사진은 매일 자동으로 정리됩니다.</li>
 <li>계정 삭제는 앱의 설정에서 즉시 할 수 있습니다. 사진·게시물·반응·쪽지·기기 토큰이 함께 삭제되고, 크루장이었다면 가장 먼저 들어온 크루원에게 넘어갑니다(혼자였다면 크루도 삭제).</li>
 <li>삭제된 기록은 실제 이용 중인 서비스 요금제의 보존 기간이 끝날 때까지 접근이 제한된 데이터베이스 백업에 남을 수 있습니다. Supabase의 데이터베이스 백업에는 사진 파일 자체가 포함되지 않습니다. 제공자의 보안 로그와 자발적으로 보낸 지원 이메일은 별도 목적에 따라 보관됩니다. 다른 사람이 이미 내려받거나 공유한 사본은 그 사람의 기기에서 지울 수 없습니다.</li>
+<li>사진 저장 위치를 옮기는 동안(2026년 12월부터) 운영자는 옮기는 사진의 사본을 암호화된 기기에 보관하고, 옮기기가 끝나면 지웁니다. 이 기간에 지운 사진·계정의 사본은 Cloudflare와 운영자 기기에서 7일 안에 지웁니다.</li>
 </ul>
 <h2>6. 알림</h2>
 <p>알림은 종류별로 앱 안에서 끄고 켤 수 있습니다. 끄면 서버가 발송하지 않습니다.</p>

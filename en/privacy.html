@@ -2,7 +2,7 @@
 
 <span class="tape">platelog</span>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective October 10, 2026 · <a href="index.html">platelog</a> · <a href="support.html">Support</a></p>
+<p class="meta">Effective December 3, 2026 · <a href="index.html">platelog</a> · <a href="support.html">Support</a></p>
 <p>platelog (the "app") is an app for sharing meal photos with a small crew of 2 to 6 friends, partners, or family. This document explains what information the app receives, when and why, who can see it, and how to delete it.</p>
 <h2>1. Information we collect</h2>
 <table><tr><th>Information</th><th>When</th><th>Why</th></tr>
@@ -22,6 +22,7 @@
 <p>To run the app, we entrust processing to the companies below. Information is sent to them over the internet as you use the app.</p>
 <ul>
 <li><strong>Supabase Pte. Ltd.</strong> (a Singapore company; servers in Tokyo, Japan, ap-northeast-1): database and file storage, and sign-in. It keeps all the information in section 1 until you delete your account (section 5). Contact: <a href="mailto:privacy@supabase.com">privacy@supabase.com</a></li>
+<li><strong>Cloudflare, Inc.</strong> (a United States company; storage location set to Asia-Pacific): photo file storage (Cloudflare R2). It keeps the photo files you take or post in the app until you delete the photo or your account (section 5). Contact: <a href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a></li>
 <li><strong>Apple Inc.</strong> (United States): delivering notifications to iPhone (APNs). It handles the push token, the notification text (member nicknames, message and comment text), and a photo thumbnail URL that works for only 10 minutes, for as long as delivery requires (under Apple's policy). <a href="https://www.apple.com/legal/privacy/contact/">Privacy contact</a></li>
 <li><strong>Google LLC</strong> (United States): delivering notifications to Android (FCM). The information sent and how it's kept are the same as for Apple (under Google's policy). <a href="https://support.google.com/policies/contact/general_privacy_form">Privacy contact</a></li>
 </ul>
@@ -31,7 +32,7 @@
 <li>Every database table has row-level permissions, so the server gives photos, messages, and reactions only to members of the same crew.</li>
 <li>The server admin key stays on the server and is never put in the app.</li>
 <li>Data is sent over TLS and encrypted when stored. Photos are read only through signed URLs that expire quickly, and EXIF metadata is removed before storage.</li>
-<li>Personal information is handled in Korea (the operator), Japan (servers), Singapore (Supabase), and the United States (Apple, Google). We check each country's data protection rules and take the measures above.</li>
+<li>Personal information is handled in Korea (the operator), Japan (servers), Singapore (Supabase), and the United States (Apple, Google, Cloudflare). Photo files entrusted to Cloudflare are set to be stored in the Asia-Pacific region; Cloudflare chooses the actual data center. We check each country's data protection rules and take the measures above.</li>
 </ul>
 <h2>5. Retention and deletion</h2>
 <ul>
@@ -39,6 +40,7 @@
 <li>If you choose how long to keep photos in Settings (Forever · 30 days · 90 days · 1 year), older photos are deleted automatically every day.</li>
 <li>You can delete your account right away in the app's Settings. Your photos, posts, reactions, messages, and device tokens are deleted with it. If you were the leader, the role passes to the member who joined first (if you were the only member, the crew is deleted too).</li>
 <li>Deleted records may remain in restricted database backups until they expire under the active service plan. Supabase database backups do not contain photo files. Provider security logs and voluntary support correspondence have separate retention purposes. Copies that members previously downloaded or shared cannot be erased from their devices.</li>
+<li>While we move photo storage (from December 2026), the operator keeps a copy of the photos being moved on an encrypted device and deletes it when the move is finished. Copies of photos and accounts deleted during this period are removed from Cloudflare and the operator's device within 7 days.</li>
 </ul>
 <h2>6. Notifications</h2>
 <p>You can turn each type of notification on or off in the app. When a type is off, the server doesn't send it.</p>

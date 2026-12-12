@@ -11,14 +11,15 @@ nav{display:flex;flex-wrap:wrap;gap:4px 20px}nav a,.languages a{display:inline-f
 .faq div{display:grid;grid-template-columns:minmax(160px,26%) 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
 .faq dt{font-weight:650}
 .faq dd{margin:0;overflow-wrap:anywhere}
+.collection .field-label{display:none}
 @media(max-width:600px){
   .faq div{display:block}
   .faq dd{margin-top:6px;font-size:16px}
   .collection,.collection tbody,.collection tr,.collection td{display:block}
-  .collection tr:first-child{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .collection thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   .collection tr{padding:16px 0;border-bottom:1px solid var(--line)}
   .collection td{padding:0;border:0;font-size:16px}
   .collection td:first-child{font-weight:650}
   .collection td+td{margin-top:6px}
-  .collection td+td::before{content:attr(data-label);font-size:14px;color:var(--soft);display:inline-block;margin-right:.65em;font-weight:600}
+  .collection .field-label{font-size:14px;color:var(--soft);display:inline-block;margin-right:.65em;font-weight:600}
 }
